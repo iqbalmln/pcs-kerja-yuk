@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 import NotificationView from '../views/NotificationView.vue'
+import ChartsView from '@/views/ChartsView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -16,6 +17,12 @@ const router = createRouter({
       name: 'notification',
       component: NotificationView,
       meta: { title: 'Notification | PCS Portal' },
+    },
+    {
+      path: '/chart',
+      name: 'Chart',
+      component: ChartsView,
+      meta: { title: 'Chart' },
     },
   ],
 })
